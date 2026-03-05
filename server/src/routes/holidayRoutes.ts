@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { getHolidays } from '../controllers/holidayController';
+import { getHolidays } from '../controllers/holidayController.js';
 
 const router = Router();
 

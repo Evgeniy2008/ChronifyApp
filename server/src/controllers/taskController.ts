@@ -1,6 +1,6 @@
 import { Response } from 'express';
-import { Task } from '../models/Task';
-import { AuthenticatedRequest, CreateTaskDto, UpdateTaskDto, ReorderTaskDto } from '../types';
+import { Task } from '../models/Task.js';
+import { AuthenticatedRequest, CreateTaskDto, UpdateTaskDto, ReorderTaskDto } from '../types/index.js';
 
 export const getAllTasks = async (req: AuthenticatedRequest, res: Response): Promise<void> => {
   try {

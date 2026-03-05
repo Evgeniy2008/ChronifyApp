@@ -3,10 +3,10 @@ import cors from 'cors';
 import dotenv from 'dotenv';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { connectDB } from './config/database';
-import taskRoutes from './routes/taskRoutes';
-import holidayRoutes from './routes/holidayRoutes';
-import authRoutes from './routes/authRoutes';
+import { connectDB } from './config/database.js';
+import taskRoutes from './routes/taskRoutes.js';
+import holidayRoutes from './routes/holidayRoutes.js';
+import authRoutes from './routes/authRoutes.js';
 
 dotenv.config();
 
