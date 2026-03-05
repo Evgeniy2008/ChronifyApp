@@ -1,5 +1,5 @@
 import axios from 'axios';
-import { IHoliday } from '../types/index.js';
+import { IHoliday } from '../types/index';
 
 const HOLIDAYS_API_BASE = 'https://date.nager.at/api/v3';
 

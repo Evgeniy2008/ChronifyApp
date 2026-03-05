@@ -2,19 +2,17 @@ import express, { Application } from 'express';
 import cors from 'cors';
 import dotenv from 'dotenv';
 import path from 'path';
-import { fileURLToPath } from 'url';
-import { connectDB } from './config/database.js';
-import taskRoutes from './routes/taskRoutes.js';
-import holidayRoutes from './routes/holidayRoutes.js';
-import authRoutes from './routes/authRoutes.js';
+import { connectDB } from './config/database';
+import taskRoutes from './routes/taskRoutes';
+import holidayRoutes from './routes/holidayRoutes';
+import authRoutes from './routes/authRoutes';
 
 dotenv.config();
 
 const app: Application = express();
 const PORT = process.env.PORT || 5000;
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
+const __dirname = path.resolve();
 
 app.use(cors());
 app.use(express.json());

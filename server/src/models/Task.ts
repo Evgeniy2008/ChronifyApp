@@ -1,5 +1,5 @@
 import mongoose, { Schema, Document } from 'mongoose';
-import { ITask } from '../types/index.js';
+import { ITask } from '../types/index';
 
 export interface ITaskDocument extends ITask, Document {}
 

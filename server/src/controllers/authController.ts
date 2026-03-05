@@ -1,8 +1,8 @@
 import { Request, Response } from 'express';
 import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
-import { User } from '../models/User.js';
-import { LoginDto, RegisterDto } from '../types/index.js';
+import { User } from '../models/User';
+import { LoginDto, RegisterDto } from '../types/index';
 
 const signToken = (userId: string): string => {
   return jwt.sign({ userId }, process.env.JWT_SECRET || 'chronify-secret', { expiresIn: '7d' });
