@@ -5,8 +5,8 @@ import {
   updateTask,
   deleteTask,
   reorderTasks
-} from '../controllers/taskController';
-import { requireAuth } from '../middleware/authMiddleware';
+} from '../controllers/taskController.js';
+import { requireAuth } from '../middleware/authMiddleware.js';
 
 const router = Router();
 
